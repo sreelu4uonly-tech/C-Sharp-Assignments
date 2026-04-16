@@ -1,0 +1,17 @@
+<Solution>
+  <Project Path="BankOperations/BankOperations.csproj" />
+  <Project Path="Calculator/Calculator.csproj" />
+  <Project Path="Canditates/Canditates.csproj" />
+  <Project Path="CompoundAssignment/CompoundAssignment.csproj" />
+  <Project Path="DetermineEvenOROddNum/DetermineEvenOROddNum.csproj" />
+  <Project Path="LeapYear/LeapYear.csproj" />
+  <Project Path="MathOperations/MathOperations.csproj" />
+  <Project Path="PrintWithContinue/PrintWithContinue.csproj" />
+  <Project Path="StudentPercentage/StudentPercentage.csproj" />
+  <Project Path="StudentResult/StudentResult.csproj" />
+  <Project Path="SwapByUsingXOR/SwapByUsingXOR.csproj" />
+  <Project Path="TriangleClassification/TriangleClassification.csproj" />
+  <Project Path="UseGoto/UseGoto.csproj" />
+  <Project Path="WeekDisplay/WeekDisplay.csproj" />
+  <Project Path="WhileCounter/WhileCounter.csproj" />
+</Solution>
